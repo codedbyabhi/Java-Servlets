@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Person Details</title>
+<style>
+	body {
+		font-family: Georgia, "Times New Roman", serif;
+		background: #09090b;
+		margin: 0;
+		padding: 30px;
+		display: flex;
+		justify-content: center;
+	}
+
+	form {
+		width: 100%;
+		max-width: 440px;
+		background: #111115;
+		border: 1px solid #27272a;
+		border-radius: 16px;
+		padding: 24px;
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		box-shadow: 0 16px 36px rgba(0, 0, 0, 0.65);
+	}
+
+	h1 {
+		margin: 0 0 8px;
+		text-align: center;
+		color: #f4f4f5;
+		font-size: 24px;
+	}
+
+	.row {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+
+	.icon {
+		width: 42px;
+		height: 36px;
+		background: #1f1f25;
+		border: 1px solid #32323b;
+		border-radius: 8px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-size: 18px;
+		flex-shrink: 0;
+	}
+
+	.row label,
+	.row lable {
+		width: 115px;
+		font-weight: bold;
+		color: #e4e4e7;
+		flex-shrink: 0;
+	}
+
+	.colon {
+		font-weight: bold;
+		color: #a1a1aa;
+		flex-shrink: 0;
+	}
+
+	.row input {
+		flex: 1;
+		min-width: 0;
+		padding: 7px 10px;
+		border: 1px solid #32323b;
+		border-radius: 6px;
+		background: #18181d;
+		color: #ffffff;
+		font-weight: bold;
+		font-size: 15px;
+	}
+
+	.row input::placeholder {
+		color: #71717a;
+	}
+
+	.row input:focus {
+		outline: none;
+		border-color: #ffffff;
+	}
+
+	input[type="submit"] {
+		margin-top: 10px;
+		padding: 10px 24px;
+		align-self: center;
+		border: 1px solid #3f3f46;
+		border-radius: 10px;
+		background: #ffffff;
+		color: #09090b;
+		font-size: 16px;
+		font-weight: bold;
+		cursor: pointer;
+	}
+
+	input[type="submit"]:hover {
+		background: #e4e4e7;
+	}
+
+	br {
+		display: none;
+	}
+</style>
+</head>
+<body>
+
+	<form action="person" method="post">
+		<h1>Person Details</h1>
+
+		<div class="row">
+			<span class="icon">👤</span>
+			<label>Name</label>
+			<span class="colon">:</span>
+			<input type="text" name="name">
+		</div>
+
+		<div class="row">
+			<span class="icon">📅</span>
+			<label>Age</label>
+			<span class="colon">:</span>
+			<input type="number" name="age">
+		</div>
+
+		<div class="row">
+			<span class="icon">📞</span>
+			<label>Mobile</label>
+			<span class="colon">:</span>
+			<input type="number" name="number">
+		</div>
+
+		<div class="row">
+			<span class="icon">✉️</span>
+			<label>Email</label>
+			<span class="colon">:</span>
+			<input type="text" name="email">
+		</div>
+
+		<div class="row">
+			<span class="icon">🏛️</span>
+			<label>Department</label>
+			<span class="colon">:</span>
+			<input type="text" name="dept">
+		</div>
+
+		<div class="row">
+			<span class="icon">🪙</span>
+			<label>Salary</label>
+			<span class="colon">:</span>
+			<input type="number" name="sal">
+		</div>
+
+		<div class="row">
+			<span class="icon">📍</span>
+			<label>City</label>
+			<span class="colon">:</span>
+			<input type="text" name="city">
+		</div>
+
+		<div class="row">
+			<span class="icon">💼</span>
+			<label>Designation</label>
+			<span class="colon">:</span>
+			<input type="text" name="desg">
+		</div>
+
+		<div class="row">
+			<span class="icon">⭐</span>
+			<label>Experience</label>
+			<span class="colon">:</span>
+			<input type="text" name="exp">
+		</div>
+
+		<div class="row">
+			<span class="icon">🗓️</span>
+			<label>Joining Date</label>
+			<span class="colon">:</span>
+			<input type="date" name="date">
+		</div>
+
+		<input type="submit" value="Click">
+	</form>
+
+</body>
+</html>
